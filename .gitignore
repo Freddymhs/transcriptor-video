@@ -1,0 +1,8 @@
+videos/
+whisper-large-v3/
+*.mp4
+*.mkv
+*.avi
+*.mov
+__pycache__/
+*.pyc
